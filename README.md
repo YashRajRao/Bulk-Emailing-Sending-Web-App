@@ -150,3 +150,6 @@ File Size Limits - 5MB attachment limit, 10MB request limit
 CORS Protection - Secure cross-origin requests
 Input Sanitization - Protected against malicious inputs
  
+<img width="1900" height="1080" alt="Email Sending Section" src="https://github.com/user-attachments/assets/dab5ef8d-5539-4fdd-af72-061ef3ff3050" />
+<img width="1893" height="1080" alt="Upload Excel File Section" src="https://github.com/user-attachments/assets/2240306d-e49f-4c6f-991f-240741c905cb" />
+<img width="1893" height="1080" alt="Send Email Section" src="https://github.com/user-attachments/assets/56d05c1a-b9ad-4b18-a63f-20904d785a5c" />
